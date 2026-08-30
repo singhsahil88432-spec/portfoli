@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mayank Kumar | Full Stack Developer & Problem Solver</title>
+  <meta name="description" content="Portfolio of Mayank Kumar - B.Tech CSE student, Full Stack MERN Developer, and DSA enthusiast with 70+ solved competitive programming problems.">
+  <meta name="keywords" content="Mayank Kumar, Full Stack Developer, MERN Stack, React.js, Node.js, DSA, LeetCode, CodeChef, Portfolio, Web Developer">
+  <meta name="author" content="Mayank Kumar">
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Mayank Kumar | Full Stack Developer Portfolio">
+  <meta property="og:description" content="Explore Mayank Kumar's projects including Virtual Course LMS and Visual-Sort-Lab, skills in MERN and C++/Java, and competitive achievements.">
+  <meta property="og:image" content="assets/profile.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Ambient Animated Background -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+  </div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Mayank Kumar Home">
+        <div class="nav-logo-badge">MK</div>
+        <span>Mayank<span class="gradient-text">.dev</span></span>
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#achievements" class="nav-link">Achievements</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle light or dark theme" title="Toggle Theme">
+          <svg id="theme-icon-sun" class="sun-icon" style="display:none;" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg id="theme-icon-moon" class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button id="open-cv-modal-nav" class="btn btn-primary btn-sm" aria-label="View Resume / CV">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+            <polyline points="10 9 9 9 8 9"></polyline>
+          </svg>
+          <span>View CV</span>
+        </button>
+
+        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Toggle menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="status-badge">
+              <span class="pulse-dot"></span>
+              <span>Available for Software Engineering Roles & Internships</span>
+            </div>
+
+            <div class="hero-header-text">
+              <span class="hero-greeting">Hi there, I'm</span>
+              <h1 class="hero-name">Mayank <span class="gradient-text">Kumar</span></h1>
+              <div class="hero-roles">
+                <span>Passionate</span>
+                <span class="typewriter-text" id="typewriter"></span><span class="cursor"></span>
+              </div>
+            </div>
+
+            <p class="hero-bio">
+              Computer Science & Engineering undergraduate at Lovely Professional University. 
+              Specializing in building robust, responsive MERN full-stack web applications, scalable REST APIs, and solving challenging algorithmic problems.
+            </p>
+
+            <!-- Quick Contact Pills -->
+            <div class="hero-contact-pills">
+              <div class="contact-pill copyable-pill" data-copy="singhsahil88432@gmail.com" title="Click to copy email">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                <span>singhsahil88432@gmail.com</span>
+                <svg class="copy-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+              </div>
+
+              <div class="contact-pill copyable-pill" data-copy="+917903334288" title="Click to copy phone number">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <span>+91 7903334288</span>
+                <svg class="copy-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+              </div>
+
+              <div class="contact-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Phagwara, Punjab / Bihar, India</span>
+              </div>
+            </div>
+
+            <!-- CTA Actions -->
+            <div class="hero-cta-group">
+              <a href="#projects" class="btn btn-primary btn-lg">
+                <span>Explore Projects</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+
+              <button id="hero-cv-btn" class="btn btn-secondary btn-lg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                </svg>
+                <span>View Full CV</span>
+              </button>
+
+              <a href="#contact" class="btn btn-outline btn-lg">
+                <span>Let's Talk</span>
+              </a>
+            </div>
+
+            <!-- Dedicated Social & Profile Icon Bar -->
+            <div class="hero-social-bar">
+              <!-- LinkedIn -->
+              <a href="https://www.linkedin.com/in/mayankkumar" target="_blank" rel="noopener noreferrer" class="social-icon-btn linkedin" title="LinkedIn Profile" aria-label="LinkedIn Profile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+              </a>
+
+              <!-- GitHub -->
+              <a href="https://github.com/singhsahil88432-spec" target="_blank" rel="noopener noreferrer" class="social-icon-btn github" title="GitHub Profile" aria-label="GitHub Profile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                </svg>
+              </a>
+
+              <!-- Email Direct -->
+              <a href="mailto:singhsahil88432@gmail.com" class="social-icon-btn email" title="Send Email" aria-label="Send Email">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </a>
+
+              <!-- LeetCode -->
+              <a href="#achievements" class="social-icon-btn" title="LeetCode Profile (40+ Problems, 1355 Rating)" aria-label="LeetCode Profile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 .578.966l.012.015.015.023 2.873 3.755a1.375 1.375 0 0 0 2.182-1.67l-2.613-3.415a3.17 3.17 0 0 1-.318-.544 3.003 3.003 0 0 1-.186-.549 3.04 3.04 0 0 1-.035-1.282 2.946 2.946 0 0 1 .674-1.18l3.66-3.918 4.793-5.127a1.375 1.375 0 0 0-1.028-2.316zm.135 10.428a1.375 1.375 0 0 0-1.375 1.375c0 .76.615 1.375 1.375 1.375h6.634a1.375 1.375 0 0 0 1.375-1.375 1.375 1.375 0 0 0-1.375-1.375z"/>
+                </svg>
+              </a>
+
+              <!-- CodeChef -->
+              <a href="#achievements" class="social-icon-btn" title="CodeChef Profile (2★, 1443 Rating)" aria-label="CodeChef Profile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M11.666 0C5.223 0 0 5.223 0 11.666s5.223 11.667 11.666 11.667c6.444 0 11.667-5.224 11.667-11.667S18.11 0 11.666 0zm4.84 17.51a6.666 6.666 0 0 1-4.84 2.156c-3.682 0-6.666-2.984-6.666-6.666 0-3.683 2.984-6.667 6.666-6.667 1.84 0 3.507.747 4.713 1.953l-1.887 1.887a4.004 4.004 0 0 0-2.826-1.173c-2.209 0-4 1.791-4 4s1.791 4 4 4c1.104 0 2.104-.447 2.826-1.173l2.014 2.013z"/>
+                </svg>
+              </a>
+
+              <!-- CV Modal Trigger Icon -->
+              <button class="social-icon-btn cv-btn" id="social-cv-trigger" title="Interactive CV Viewer" aria-label="View CV Modal">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Hero Visual & Avatar -->
+          <div class="hero-visual">
+            <div class="avatar-wrapper">
+              <div class="avatar-glow-ring"></div>
+              
+              <!-- Floating Highlight Badge 1 -->
+              <div class="floating-badge badge-top-right">
+                <span style="font-size: 1.2rem;">⚡</span>
+                <div>
+                  <div style="font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase;">Specialist</div>
+                  <div>MERN Stack</div>
+                </div>
+              </div>
+
+              <!-- Floating Highlight Badge 2 -->
+              <div class="floating-badge badge-bottom-left">
+                <span style="font-size: 1.2rem;">🎯</span>
+                <div>
+                  <div style="font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase;">Competitive</div>
+                  <div>70+ DSA Solved</div>
+                </div>
+              </div>
+
+              <div class="avatar-card">
+                <img src="assets/profile.jpg" alt="Mayank Kumar - Full Stack Developer" class="avatar-img" width="340" height="340">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & STATS SECTION -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <!-- Interactive Stats Counter Bar -->
+        <div class="stats-grid">
+          <div class="stat-card glass-card">
+            <div class="stat-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+            <div class="stat-number" data-target="70">0+</div>
+            <div class="stat-label">DSA Problems Solved</div>
+          </div>
+
+          <div class="stat-card glass-card">
+            <div class="stat-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <div class="stat-number" data-target="2">0</div>
+            <div class="stat-label">Major Full-Stack Projects</div>
+          </div>
+
+          <div class="stat-card glass-card">
+            <div class="stat-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <div class="stat-number">3.35</div>
+            <div class="stat-label">LPU Academic CGPA</div>
+          </div>
+
+          <div class="stat-card glass-card">
+            <div class="stat-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="7"></circle>
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+              </svg>
+            </div>
+            <div class="stat-number" data-target="2">0</div>
+            <div class="stat-label">Industry Certifications</div>
+          </div>
+        </div>
+
+        <div class="section-header">
+          <div class="section-badge">Get To Know Me</div>
+          <h2 class="section-title">Driven by Curiosity, Built for <span class="gradient-text">Performance</span></h2>
+          <p class="section-subtitle">A blend of computer science foundations, full-stack web engineering, and an eagerness to solve complex real-world challenges.</p>
+        </div>
+
+        <div class="about-detail-grid">
+          <div class="about-bio-card glass-card">
+            <h3 style="font-size: 1.5rem;">Who I Am</h3>
+            <p>
+              I am a dedicated Computer Science & Engineering undergraduate at <strong>Lovely Professional University</strong> with a strong penchant for designing scalable web architectures and solving algorithmic challenges.
+            </p>
+            <p>
+              My expertise spans the entire development lifecycle: building responsive, user-centric frontends with <strong>React.js</strong> and <strong>Tailwind CSS</strong>, engineering reliable backend microservices and RESTful APIs using <strong>Node.js</strong> and <strong>Express.js</strong>, and optimizing persistent data layers with <strong>MongoDB</strong> and <strong>MySQL</strong>.
+            </p>
+            <p>
+              Beyond development, I constantly sharpen my analytical intuition through daily practice on <strong>LeetCode (Rating 1355)</strong> and <strong>CodeChef (Rating 1443, 2★)</strong>, mastering core topics in Data Structures, Sorting, Searching, and Dynamic Programming.
+            </p>
+          </div>
+
+          <div class="about-highlights-card glass-card">
+            <h3 style="font-size: 1.5rem;">Core Competencies</h3>
+            <ul class="highlight-list">
+              <li class="highlight-item">
+                <div class="highlight-icon">✓</div>
+                <div class="highlight-text">
+                  <h4>Full-Stack MERN Architecture</h4>
+                  <p>State management, REST APIs, authentication (Firebase/JWT), and database optimization.</p>
+                </div>
+              </li>
+              <li class="highlight-item">
+                <div class="highlight-icon">✓</div>
+                <div class="highlight-text">
+                  <h4>Data Structures & Problem Solving</h4>
+                  <p>Proficient in C/C++, Java, and algorithmic optimization with proven ratings.</p>
+                </div>
+              </li>
+              <li class="highlight-item">
+                <div class="highlight-icon">✓</div>
+                <div class="highlight-text">
+                  <h4>Payment & Media Integrations</h4>
+                  <p>Hands-on integration with Razorpay Payment Gateway & Cloudinary Cloud Storage.</p>
+                </div>
+              </li>
+              <li class="highlight-item">
+                <div class="highlight-icon">✓</div>
+                <div class="highlight-text">
+                  <h4>Modern Responsive UI/UX</h4>
+                  <p>Crafting accessible, pixel-perfect, and animated user interfaces with CSS & Tailwind.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="skills-section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-badge">Technical Expertise</div>
+          <h2 class="section-title">Skills & <span class="gradient-text">Technologies</span></h2>
+          <p class="section-subtitle">A comprehensive toolkit spanning programming languages, modern frameworks, database management, and development utilities.</p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="skills-filter-nav" id="skills-filter">
+          <button class="filter-btn active" data-filter="all">All Skills</button>
+          <button class="filter-btn" data-filter="languages">Languages</button>
+          <button class="filter-btn" data-filter="frameworks">Frameworks & Web</button>
+          <button class="filter-btn" data-filter="database">Databases</button>
+          <button class="filter-btn" data-filter="tools">Tools & Cloud</button>
+          <button class="filter-btn" data-filter="soft">Soft Skills</button>
+        </div>
+
+        <!-- Skills Grid -->
+        <div class="skills-grid" id="skills-grid">
+          <!-- Languages -->
+          <div class="skill-card glass-card" data-category="languages">
+            <div class="skill-header">
+              <div class="skill-icon-wrap" style="color: #00599c;">
+                <!-- C/C++ SVG -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/></svg>
+              </div>
+              <div class="skill-info">
+                <h4>C / C++</h4>
+                <span>DSA & Foundations</span>
+              </div>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 88%;"></div></div>
+          </div>
+
+          <div class="skill-card glass-card" data-category="languages">
+            <div class="skill-header">
+              <div class="skill-icon-wrap" style="color: #f89820;">
+                <!-- Java SVG -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8.851 18.56s-.917.534.667.7c2.043.214 3.72-.16 3.72-.16l.24.401s-1.815.534-4.509.187c-3.176-.4-1.041-1.655-.118-1.128zm-1.068-3.15s-1.147.774 1.12 1.042c2.8.32 5.043-.24 5.043-.24l.187.427s-2.748.561-6.19.187c-3.922-.428-.96-2.029-.16-1.416zm7.258-4.536c.454 1.388-.694 2.642-1.921 3.496-1.228.854-2.615 1.494-3.922 2.215-.294.16-.587.32-.88.48-.134.08-.267.16-.374.267-.214.214-.24.534-.107.774.134.24.427.347.72.32 1.094-.107 2.162-.48 3.176-.907 1.307-.56 2.508-1.334 3.389-2.375 1.04-1.228 1.468-2.882.854-4.322-.32-.774-.934-1.388-1.574-1.948l.639 1.999zm-4.723-4.349c-.24.774-.454 1.574-.534 2.375-.08.8.053 1.628.454 2.322.374.667.987 1.174 1.681 1.521.694.347 1.468.48 2.241.48.427 0 .854-.053 1.254-.187.32-.107.614-.267.88-.48.24-.214.427-.48.534-.774.107-.294.107-.614.053-.907-.107-.587-.48-1.067-.934-1.468-.907-.8-2.054-1.334-3.175-1.788-.8-.32-1.6-.64-2.454-.854v-.248z"/></svg>
+              </div>
+              <div class="skill-info">
+                <h4>Java</h4>
+                <span>OOP & Problem Solving</span>
+              </div>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 82%;"></div></div>
+          </div>
+
+          <div class="skill-card glass-card" data-category="languages">
+            <div class="skill-header">
+              <div class="skill-icon-wrap" style="color: #f7df1e;">
+                <!-- JS SVG -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h18v18H3V3zm16.525 13.707c-.131-.821-.666-1.511-2.252-2.155-.654-.274-1.332-.487-1.416-.951-.048-.25.048-.487.309-.642.44-.262 1.107-.166 1.547.19.179.143.345.345.452.571l1.737-1.071c-.345-.63-.88-1.142-1.558-1.439-.821-.357-1.784-.404-2.618-.119-.833.286-1.511.904-1.63 1.796-.143 1.154.512 2.082 1.642 2.57 1.035.452 1.749.642 1.832 1.19.095.535-.404.916-1.154.916-.761 0-1.368-.405-1.749-.964l-1.761 1.095c.571 1.035 1.547 1.63 2.76 1.725 1.285.095 2.546-.381 2.891-1.677v-.07zm-7.067-.095c0-.987-.048-1.927-.083-2.82h-1.975v3.427c0 .88.024 1.487-.202 1.785-.262.345-.738.404-1.142.345-.405-.059-.726-.262-.904-.559l-1.642 1.142c.5.857 1.345 1.345 2.332 1.463 1.083.131 2.213-.19 2.927-.928.535-.559.689-1.249.689-2.855v-.998z"/></svg>
+              </div>
+              <div class="skill-info">
+                <h4>JavaScript (ES6+)</h4>
+                <span>Modern Web & Async</span>
+              </div>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+          </div>
+
+          <!-- Frameworks & Web -->
+          <div class="skill-card glass-card" data-category="frameworks">
+            <div class="skill-header">
+              <div class="skill-icon-wrap" style="color: #61dafb;">
+                <!-- React SVG -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 9c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3m0-7C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg>
+              </div>
+              <div class="skill-info">
+                <h4>React.js</h4>
+                <span>Hooks, State & SPA</span>
+              </div>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 88%;"></div></div>
+          </div>
+
+          <div class="skill-card glass-card" data-category="frameworks">
+            <div class="skill-header">
+              <div class="skill-icon-wrap" style="color: #68a063;">
+                <!-- Node.js SVG -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L3 7.2v10.6L12 23l9-5.2V7.2L12 2zm6.75 14.7L12 20.6l-6.75-3.9V8.3L12 4.4l6.75 3.9v8.4z"/></svg>
+              </div>
+              <div class="skill-info">
+                <h4>Node.js</h4>
+                <span>Backend Runtime</span>
+              </div>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%;"></div></div>
+          </div>
+
+          <div class="skill-card glass-card" data-category="frameworks">
+            <div class="skill-header">
+              <div class="skill-info">
+                <h4>Express.js</h4>
+                <span>REST APIs & Routing</span>
+              </div>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 84%;"></div></div>
+          </div>
+
+          <div class="skill-card glass-card" data-category="frameworks">
+            <div class="skill-header">
+              <div class="skill-icon-wrap" style="color: #e34f26;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L3 7v10l9 5 9-5V7l-9-5zm6.8 14.3L12 20.1l-6.8-3.8V8.7L12 4.9l6.8 3.8v7.6z"/></svg>
+              </div>
+              <div class="skill-info">
+                <h4>HTML5 & CSS3</h4>
+                <span>Semantic & Responsive</span>
+              </div>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 95%;"></div></div>
+          </div>
+
+          <div class="skill-card glass-card" data-category="frameworks">
+            <div class="skill-header">
+              <div class="skill-icon-wrap" style="color: #38bdf8;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 6c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6zm0 10c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4z"/></svg>
+              </div>
+              <div class="skill-info">
+                <h4>Tailwind CSS & Bootstrap</h4>
+                <span>Utility & Components</span>
+              </div>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+          </div>
+
+          <!-- Databases -->
+          <div class="skill-card glass-card" data-category="database">
+            <div class="skill-header">
+              <div class="skill-icon-wrap" style="color: #47a248;">
+                <!-- MongoDB SVG -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+              </div>
+              <div class="skill-info">
+                <h4>MongoDB</h4>
+                <span>Mongoose & Aggregation</span>
+              </div>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 86%;"></div></div>
+          </div>
+
+          <div class="skill-card glass-card" data-category="database">
+            <div class="skill-header">
+              <div class="skill-icon-wrap" style="color: #00758f;">
+                <!-- MySQL SVG -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C7.58 3 4 4.79 4 7v10c0 2.21 3.58 4 8 4s8-1.79 8-4V7c0-2.21-3.58-4-8-4zm0 2c3.87 0 6 1.34 6 2s-2.13 2-6 2-6-1.34-6-2 2.13-2 6-2zm0 14c-3.87 0-6-1.34-6-2v-2.23c1.61.78 3.72 1.23 6 1.23s4.39-.45 6-1.23V17c0 .66-2.13 2-6 2zm0-5c-3.87 0-6-1.34-6-2v-2.23c1.61.78 3.72 1.23 6 1.23s4.39-.45 6-1.23V12c0 .66-2.13 2-6 2z"/></svg>
+              </div>
+              <div class="skill-info">
+                <h4>MySQL</h4>
+                <span>Relational Schema & SQL</span>
+              </div>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 80%;"></div></div>
+          </div>
+
+          <!-- Tools & Cloud -->
+          <div class="skill-card glass-card" data-category="tools">
+            <div class="skill-header">
+              <div class="skill-icon-wrap" style="color: #f05032;">
+                <!-- Git SVG -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+              </div>
+              <div class="skill-info">
+                <h4>Git & GitHub</h4>
+                <span>Version Control & CI</span>
+              </div>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+          </div>
+
+          <div class="skill-card glass-card" data-category="tools">
+            <div class="skill-header">
+              <div class="skill-icon-wrap" style="color: #007acc;">
+                <!-- VS Code SVG -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 2.5L7.2 10.9 3.5 8.1 1.5 9.3 5.4 12 1.5 14.7l2 1.2 3.7-2.8 10.3 8.4 4.5-2.2V4.7l-4.5-2.2zm1.5 4.3v10.4l-6.8-5.2 6.8-5.2z"/></svg>
+              </div>
+              <div class="skill-info">
+                <h4>VS Code</h4>
+                <span>IDE & Debugging</span>
+              </div>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 92%;"></div></div>
+          </div>
+
+          <div class="skill-card glass-card" data-category="tools">
+            <div class="skill-header">
+              <div class="skill-icon-wrap" style="color: #3b82f6;">
+                <!-- Cloudinary / Razorpay -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+              </div>
+              <div class="skill-info">
+                <h4>Cloudinary & Razorpay</h4>
+                <span>Media & Payment APIs</span>
+              </div>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%;"></div></div>
+          </div>
+
+          <!-- Soft Skills -->
+          <div class="skill-card glass-card" data-category="soft">
+            <div class="skill-header">
+              <div class="skill-icon-wrap" style="color: #10b981;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+              </div>
+              <div class="skill-info">
+                <h4>Problem-Solving</h4>
+                <span>Analytical & Algorithmic</span>
+              </div>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 95%;"></div></div>
+          </div>
+
+          <div class="skill-card glass-card" data-category="soft">
+            <div class="skill-header">
+              <div class="skill-icon-wrap" style="color: #8b5cf6;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              </div>
+              <div class="skill-info">
+                <h4>Team Collaboration</h4>
+                <span>Git Workflows & Agile</span>
+              </div>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+          </div>
+
+          <div class="skill-card glass-card" data-category="soft">
+            <div class="skill-header">
+              <div class="skill-icon-wrap" style="color: #f59e0b;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+              </div>
+              <div class="skill-info">
+                <h4>Adaptability & Quick Learner</h4>
+                <span>Rapid Technology Uptake</span>
+              </div>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 94%;"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-badge">Featured Work</div>
+          <h2 class="section-title">Projects I've <span class="gradient-text">Engineered</span></h2>
+          <p class="section-subtitle">Real-world applications built with modern web technologies, focusing on clean architecture, security, and seamless user experiences.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Virtual Course LMS -->
+          <article class="project-card glass-card">
+            <div class="project-header-bar">
+              <span class="project-category-tag">Full-Stack MERN Application</span>
+              <span class="project-date">Mar '26</span>
+            </div>
+
+            <h3 class="project-title">Virtual Course</h3>
+            <div class="project-subtitle">Learning Management System (LMS)</div>
+
+            <ul class="project-desc-list">
+              <li>Built a scalable, end-to-end full-stack LMS utilizing the MERN stack to support course publishing, dynamic student enrollment, video streams, and real-time progress analytics.</li>
+              <li>Integrated <strong>Cloudinary</strong> for fast, secure cloud video/media storage and <strong>Firebase Google Auth</strong> for frictionless single sign-on authentication.</li>
+              <li>Implemented the <strong>Razorpay payment gateway</strong> with automated webhook listeners for secure transactions, refunds, and subscription lifecycle management.</li>
+              <li>Optimized MongoDB schema indexing and REST API payloads, slashing latency and significantly elevating backend performance under load.</li>
+            </ul>
+
+            <div class="project-tech-stack">
+              <span class="tech-tag">React.js</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Express.js</span>
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">Firebase Auth</span>
+              <span class="tech-tag">Cloudinary</span>
+              <span class="tech-tag">Razorpay</span>
+            </div>
+
+            <div class="project-actions">
+              <a href="https://github.com/singhsahil88432-spec" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                </svg>
+                <span>Source Code</span>
+              </a>
+              <a href="https://github.com/singhsahil88432-spec" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                <span>Live Demo</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: Visual-Sort-Lab -->
+          <article class="project-card glass-card">
+            <div class="project-header-bar">
+              <span class="project-category-tag">Algorithms & Visualization Tool</span>
+              <span class="project-date">Feb '26</span>
+            </div>
+
+            <h3 class="project-title">Visual-Sort-Lab</h3>
+            <div class="project-subtitle">Data Structure & Algorithms Visualizer</div>
+
+            <ul class="project-desc-list">
+              <li>Engineered a highly responsive, interactive Sorting Algorithm Visualizer supporting <strong>7+ algorithms</strong> (Bubble, Merge, Quick, Insertion, Selection, Heap, Radix Sort) to demystify time complexities.</li>
+              <li>Implemented dynamic controls allowing users to adjust array sizes (5 to 100+ elements), control execution playback speed, and feed custom array inputs.</li>
+              <li>Optimized the DOM repaint cycles and layout rendering to ensure smooth 60 FPS transitions across varying device resolutions.</li>
+              <li>Designed real-time color-coded states (comparing, swapping, sorted) with step-by-step playback to maximize interactive learner engagement.</li>
+            </ul>
+
+            <div class="project-tech-stack">
+              <span class="tech-tag">React.js</span>
+              <span class="tech-tag">Tailwind CSS</span>
+              <span class="tech-tag">JavaScript (ES6)</span>
+              <span class="tech-tag">Web Animations API</span>
+              <span class="tech-tag">Algorithms</span>
+            </div>
+
+            <div class="project-actions">
+              <a href="https://github.com/singhsahil88432-spec" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                </svg>
+                <span>Source Code</span>
+              </a>
+              <a href="https://github.com/singhsahil88432-spec" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                <span>Live Demo</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS SECTION -->
+    <section class="achievements-section" id="achievements">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-badge">Competitive Programming</div>
+          <h2 class="section-title">Milestones & <span class="gradient-text">Rankings</span></h2>
+          <p class="section-subtitle">Consistent problem-solving track record across competitive programming platforms demonstrating strong algorithmic foundations.</p>
+        </div>
+
+        <div class="achievements-grid">
+          <!-- LeetCode Card -->
+          <div class="achievement-card glass-card">
+            <div class="achievement-platform-header">
+              <div class="platform-brand">
+                <div class="platform-logo leetcode-logo">
+                  <!-- LeetCode Icon -->
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 .578.966l.012.015.015.023 2.873 3.755a1.375 1.375 0 0 0 2.182-1.67l-2.613-3.415a3.17 3.17 0 0 1-.318-.544 3.003 3.003 0 0 1-.186-.549 3.04 3.04 0 0 1-.035-1.282 2.946 2.946 0 0 1 .674-1.18l3.66-3.918 4.793-5.127a1.375 1.375 0 0 0-1.028-2.316zm.135 10.428a1.375 1.375 0 0 0-1.375 1.375c0 .76.615 1.375 1.375 1.375h6.634a1.375 1.375 0 0 0 1.375-1.375 1.375 1.375 0 0 0-1.375-1.375z"/>
+                  </svg>
+                </div>
+                <div class="platform-title">
+                  <h3>LeetCode</h3>
+                  <span>Competitive Track (Feb '26)</span>
+                </div>
+              </div>
+              <span class="project-category-tag">Verified</span>
+            </div>
+
+            <div class="achievement-rating-box">
+              <div>
+                <div style="font-size: 0.8rem; color: var(--text-muted);">CONTEST RATING</div>
+                <div class="rating-value">1355</div>
+              </div>
+              <div style="text-align: right;">
+                <div style="font-size: 0.8rem; color: var(--text-muted);">PROBLEMS SOLVED</div>
+                <div style="font-size: 1.3rem; font-weight: 700; color: #fea116;">40+ Problems</div>
+              </div>
+            </div>
+
+            <div class="achievement-details">
+              <p>Actively solving Data Structure & Algorithm challenges focusing on Arrays, Strings, Two Pointers, Sliding Window, Linked Lists, Trees, and Recursion.</p>
+            </div>
+          </div>
+
+          <!-- CodeChef Card -->
+          <div class="achievement-card glass-card">
+            <div class="achievement-platform-header">
+              <div class="platform-brand">
+                <div class="platform-logo codechef-logo">
+                  <!-- CodeChef Icon -->
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M11.666 0C5.223 0 0 5.223 0 11.666s5.223 11.667 11.666 11.667c6.444 0 11.667-5.224 11.667-11.667S18.11 0 11.666 0zm4.84 17.51a6.666 6.666 0 0 1-4.84 2.156c-3.682 0-6.666-2.984-6.666-6.666 0-3.683 2.984-6.667 6.666-6.667 1.84 0 3.507.747 4.713 1.953l-1.887 1.887a4.004 4.004 0 0 0-2.826-1.173c-2.209 0-4 1.791-4 4s1.791 4 4 4c1.104 0 2.104-.447 2.826-1.173l2.014 2.013z"/>
+                  </svg>
+                </div>
+                <div class="platform-title">
+                  <h3>CodeChef</h3>
+                  <span>2★ Coder (Feb '26)</span>
+                </div>
+              </div>
+              <div class="stars-rating">★★</div>
+            </div>
+
+            <div class="achievement-rating-box">
+              <div>
+                <div style="font-size: 0.8rem; color: var(--text-muted);">CONTEST RATING</div>
+                <div class="rating-value">1443</div>
+              </div>
+              <div style="text-align: right;">
+                <div style="font-size: 0.8rem; color: var(--text-muted);">PROBLEMS SOLVED</div>
+                <div style="font-size: 1.3rem; font-weight: 700; color: #b58d67;">30+ Problems</div>
+              </div>
+            </div>
+
+            <div class="achievement-details">
+              <p>Achieved 2-Star rating by participating in Starters and Cook-Off rated contests, implementing time-optimized solutions in C++.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & CERTIFICATIONS SECTION -->
+    <section class="edu-cert-section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-badge">Academic & Credentials</div>
+          <h2 class="section-title">Education & <span class="gradient-text">Certifications</span></h2>
+          <p class="section-subtitle">Formal education trajectory and certified industry credentials backing up my engineering foundation.</p>
+        </div>
+
+        <div class="edu-cert-grid">
+          <!-- Education Column -->
+          <div>
+            <h3 style="font-size: 1.45rem; margin-bottom: 24px; display: flex; align-items: center; gap: 10px;">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent-cyan);"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+              <span>Education History</span>
+            </h3>
+
+            <div class="timeline">
+              <!-- Degree -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">Aug '25 – Present</div>
+                <div class="timeline-title">Bachelor of Technology (B.Tech) in CSE</div>
+                <div class="timeline-institute">Lovely Professional University, Phagwara, Punjab</div>
+                <div class="timeline-grade">CGPA: 3.35</div>
+              </div>
+
+              <!-- Intermediate -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">Mar '23 – May '25</div>
+                <div class="timeline-title">Intermediate (Higher Secondary - PCM)</div>
+                <div class="timeline-institute">Higher Secondary School, Nawada, Bihar</div>
+                <div class="timeline-grade">Percentage: 61%</div>
+              </div>
+
+              <!-- Matriculation -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">Mar '22 – May '23</div>
+                <div class="timeline-title">Matriculation (Secondary School)</div>
+                <div class="timeline-institute">Marchi International School, Patna, Bihar</div>
+                <div class="timeline-grade">Percentage: 63%</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certifications Column -->
+          <div>
+            <h3 style="font-size: 1.45rem; margin-bottom: 24px; display: flex; align-items: center; gap: 10px;">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent-indigo);"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+              <span>Certifications</span>
+            </h3>
+
+            <div class="cert-cards-list">
+              <!-- Cert 1 -->
+              <div class="cert-card glass-card">
+                <div class="cert-icon">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14l-4-4 1.41-1.41L11 13.17l6.59-6.59L19 8l-8 8z"/></svg>
+                </div>
+                <div class="cert-content">
+                  <h4>Introduction to C/C++</h4>
+                  <p>Comprehensive training in foundational C & C++ programming, memory management, pointers, and data structuring.</p>
+                  <div class="cert-date">Issued by <strong>Coursera</strong> • Dec '25</div>
+                </div>
+              </div>
+
+              <!-- Cert 2 -->
+              <div class="cert-card glass-card">
+                <div class="cert-icon">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                </div>
+                <div class="cert-content">
+                  <h4>Effective Time Management</h4>
+                  <p>Professional skillset training in goal prioritization, agile execution, and high-efficiency project turnaround.</p>
+                  <div class="cert-date">Issued by <strong>Tech Veda</strong> • Nov '25</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-badge">Get in Touch</div>
+          <h2 class="section-title">Let's Connect & <span class="gradient-text">Collaborate</span></h2>
+          <p class="section-subtitle">Feel free to reach out for software engineering roles, collaboration opportunities, or technical inquiries.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Direct Details -->
+          <div class="contact-info-card glass-card">
+            <h3 style="font-size: 1.5rem;">Contact Information</h3>
+            <p style="color: var(--text-secondary); line-height: 1.7;">
+              I am currently open to internship opportunities, full-time positions, and freelance web projects. Click any contact detail below to copy it instantly.
+            </p>
+
+            <div class="contact-info-item copyable-pill" data-copy="singhsahil88432@gmail.com" title="Click to copy email">
+              <div class="contact-icon-box">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="contact-meta">
+                <h4>Email Address</h4>
+                <a href="mailto:singhsahil88432@gmail.com">singhsahil88432@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-info-item copyable-pill" data-copy="+917903334288" title="Click to copy phone">
+              <div class="contact-icon-box">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div class="contact-meta">
+                <h4>Phone & WhatsApp</h4>
+                <a href="tel:+917903334288">+91 7903334288</a>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-icon-box">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="contact-meta">
+                <h4>Location</h4>
+                <p>Phagwara, Punjab / Bihar, India</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Message Form -->
+          <div class="contact-form-card glass-card">
+            <h3 style="font-size: 1.5rem; margin-bottom: 20px;">Send a Message</h3>
+            <form id="contact-form" class="contact-form">
+              <div class="form-group">
+                <label for="contact-name">Your Full Name</label>
+                <input type="text" id="contact-name" name="name" class="form-control" placeholder="e.g. Alex Johnson" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Your Email Address</label>
+                <input type="email" id="contact-email" name="email" class="form-control" placeholder="e.g. alex@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject</label>
+                <input type="text" id="contact-subject" name="subject" class="form-control" placeholder="Job Opportunity / Project Inquiry" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" class="form-control" placeholder="Write your message here..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg" id="submit-contact-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+                <span>Send Message</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-text">
+        © <span id="year-span">2026</span> Mayank Kumar. Built with passion & modern web technologies.
+      </div>
+      <div class="footer-social-links">
+        <a href="https://www.linkedin.com/in/mayankkumar" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://github.com/singhsahil88432-spec" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+        <a href="mailto:singhsahil88432@gmail.com" aria-label="Email">Email</a>
+        <a href="#" id="footer-cv-link" aria-label="View CV">CV</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- INTERACTIVE CV / RESUME MODAL -->
+  <div class="modal-overlay" id="cv-modal" role="dialog" aria-modal="true" aria-labelledby="cv-modal-heading">
+    <div class="cv-modal-box">
+      <div class="cv-modal-header">
+        <div class="cv-modal-title">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent-cyan);">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+          </svg>
+          <h3 id="cv-modal-heading">Mayank Kumar — Curriculum Vitae</h3>
+        </div>
+
+        <div class="cv-modal-controls">
+          <a href="assets/Mayank_Kumar_CV.pdf" download="Mayank_Kumar_CV.pdf" class="btn btn-primary btn-sm" title="Download CV (PDF)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download</span>
+          </a>
+
+          <a href="assets/Mayank_Kumar_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" title="Open in New Tab">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+          </a>
+
+          <button class="modal-close-btn" id="close-cv-modal" aria-label="Close CV Modal" title="Close (Esc)">
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <div class="cv-modal-body">
+        <iframe src="assets/Mayank_Kumar_CV.pdf#toolbar=1" class="cv-iframe" title="Mayank Kumar CV Document Viewer"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING BACK TO TOP BUTTON -->
+  <button class="back-to-top-btn" id="back-to-top" aria-label="Back to top" title="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <!-- MAIN JAVASCRIPT -->
+  <script src="js/main.js"></script>
+</body>
+</html>
