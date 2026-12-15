@@ -4,37 +4,37 @@
    ========================================================================== */
 
 :root {
-  /* Red Background, Yellow Name & Green Text Palette (Default) */
-  --bg-primary: #b91c1c;
-  --bg-secondary: #991b1b;
-  --bg-card: rgba(127, 29, 29, 0.88);
-  --bg-card-hover: rgba(153, 27, 27, 0.95);
-  --bg-glass: rgba(153, 27, 27, 0.88);
-  --border-glass: rgba(254, 202, 202, 0.22);
-  --border-glow: rgba(252, 165, 165, 0.45);
+  /* Deep Crimson Red Background + Harmonious Colorful Typography Palette */
+  --bg-primary: #991b1b;
+  --bg-secondary: #7f1d1d;
+  --bg-card: rgba(69, 10, 10, 0.72);
+  --bg-card-hover: rgba(69, 10, 10, 0.88);
+  --bg-glass: rgba(127, 29, 29, 0.82);
+  --border-glass: rgba(254, 240, 138, 0.18);
+  --border-glow: rgba(94, 234, 212, 0.45);
   
-  --text-primary: #86efac;
-  --text-secondary: #4ade80;
-  --text-muted: #bbf7d0;
+  --text-primary: #fffbeb;
+  --text-secondary: #bae6fd;
+  --text-muted: #fde68a;
   
-  --accent-cyan: #4ade80;
-  --accent-blue: #22c55e;
-  --accent-indigo: #86efac;
-  --accent-purple: #4ade80;
-  --accent-emerald: #4ade80;
-  --accent-amber: #86efac;
-  --accent-rose: #fca5a5;
+  --accent-cyan: #5eead4;
+  --accent-blue: #93c5fd;
+  --accent-indigo: #c4b5fd;
+  --accent-purple: #f0abfc;
+  --accent-emerald: #6ee7b7;
+  --accent-amber: #fcd34d;
+  --accent-rose: #fda4af;
   --name-red: #fde047;
   
-  --gradient-hero: linear-gradient(135deg, #bbf7d0 0%, #4ade80 50%, #22c55e 100%);
-  --gradient-accent: linear-gradient(135deg, #4ade80 0%, #22c55e 100%);
-  --gradient-card: linear-gradient(145deg, rgba(255, 255, 255, 0.08) 0%, rgba(127, 29, 29, 0.25) 100%);
-  --gradient-glow: radial-gradient(circle at 50% 50%, rgba(239, 68, 68, 0.25), transparent 70%);
+  --gradient-hero: linear-gradient(135deg, #fde047 0%, #5eead4 50%, #93c5fd 100%);
+  --gradient-accent: linear-gradient(135deg, #5eead4 0%, #93c5fd 100%);
+  --gradient-card: linear-gradient(145deg, rgba(255, 255, 255, 0.08) 0%, rgba(69, 10, 10, 0.35) 100%);
+  --gradient-glow: radial-gradient(circle at 50% 50%, rgba(253, 224, 71, 0.18), transparent 70%);
 
-  --shadow-sm: 0 2px 8px rgba(69, 10, 10, 0.25);
-  --shadow-md: 0 8px 30px rgba(69, 10, 10, 0.35);
-  --shadow-lg: 0 20px 50px rgba(69, 10, 10, 0.45);
-  --shadow-glow: 0 0 25px rgba(239, 68, 68, 0.35);
+  --shadow-sm: 0 2px 8px rgba(45, 6, 6, 0.28);
+  --shadow-md: 0 8px 30px rgba(45, 6, 6, 0.4);
+  --shadow-lg: 0 20px 50px rgba(45, 6, 6, 0.55);
+  --shadow-glow: 0 0 25px rgba(94, 234, 212, 0.25);
 
   --font-heading: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -51,28 +51,28 @@
 }
 
 [data-theme="light"] {
-  --bg-primary: #dc2626;
-  --bg-secondary: #b91c1c;
-  --bg-card: rgba(153, 27, 27, 0.88);
-  --bg-card-hover: rgba(185, 28, 28, 0.95);
-  --bg-glass: rgba(185, 28, 28, 0.88);
-  --border-glass: rgba(254, 202, 202, 0.22);
-  --border-glow: rgba(252, 165, 165, 0.45);
+  --bg-primary: #b91c1c;
+  --bg-secondary: #991b1b;
+  --bg-card: rgba(69, 10, 10, 0.65);
+  --bg-card-hover: rgba(69, 10, 10, 0.82);
+  --bg-glass: rgba(153, 27, 27, 0.85);
+  --border-glass: rgba(254, 240, 138, 0.2);
+  --border-glow: rgba(94, 234, 212, 0.45);
   
-  --text-primary: #86efac;
-  --text-secondary: #4ade80;
-  --text-muted: #bbf7d0;
+  --text-primary: #fffbeb;
+  --text-secondary: #bae6fd;
+  --text-muted: #fde68a;
   --name-red: #fde047;
   
-  --gradient-hero: linear-gradient(135deg, #bbf7d0 0%, #4ade80 50%, #22c55e 100%);
-  --gradient-accent: linear-gradient(135deg, #4ade80 0%, #22c55e 100%);
-  --gradient-card: linear-gradient(145deg, rgba(255, 255, 255, 0.08) 0%, rgba(153, 27, 27, 0.25) 100%);
-  --gradient-glow: radial-gradient(circle at 50% 50%, rgba(239, 68, 68, 0.25), transparent 70%);
+  --gradient-hero: linear-gradient(135deg, #fde047 0%, #5eead4 50%, #93c5fd 100%);
+  --gradient-accent: linear-gradient(135deg, #5eead4 0%, #93c5fd 100%);
+  --gradient-card: linear-gradient(145deg, rgba(255, 255, 255, 0.08) 0%, rgba(69, 10, 10, 0.3) 100%);
+  --gradient-glow: radial-gradient(circle at 50% 50%, rgba(253, 224, 71, 0.18), transparent 70%);
 
-  --shadow-sm: 0 2px 8px rgba(69, 10, 10, 0.25);
-  --shadow-md: 0 8px 30px rgba(69, 10, 10, 0.35);
-  --shadow-lg: 0 20px 50px rgba(69, 10, 10, 0.45);
-  --shadow-glow: 0 0 25px rgba(239, 68, 68, 0.35);
+  --shadow-sm: 0 2px 8px rgba(45, 6, 6, 0.25);
+  --shadow-md: 0 8px 30px rgba(45, 6, 6, 0.35);
+  --shadow-lg: 0 20px 50px rgba(45, 6, 6, 0.45);
+  --shadow-glow: 0 0 25px rgba(94, 234, 212, 0.25);
 }
 
 /* ==========================================================================
@@ -206,6 +206,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .name-red {
   color: var(--name-red);
+  text-shadow: 0 2px 18px rgba(253, 224, 71, 0.28);
 }
 
 .section-header {
@@ -218,10 +219,10 @@ h1, h2, h3, h4, h5, h6 {
   align-items: center;
   gap: 8px;
   padding: 6px 16px;
-  background: rgba(56, 189, 248, 0.1);
-  border: 1px solid rgba(56, 189, 248, 0.25);
+  background: rgba(252, 211, 77, 0.14);
+  border: 1px solid rgba(252, 211, 77, 0.35);
   border-radius: var(--radius-full);
-  color: var(--accent-cyan);
+  color: var(--accent-amber);
   font-size: 0.85rem;
   font-weight: 600;
   letter-spacing: 0.05em;
@@ -535,7 +536,7 @@ h1, h2, h3, h4, h5, h6 {
 .hero-greeting {
   font-size: 1.3rem;
   font-weight: 500;
-  color: var(--text-secondary);
+  color: var(--accent-amber);
 }
 
 .hero-name {
@@ -548,7 +549,7 @@ h1, h2, h3, h4, h5, h6 {
 .hero-roles {
   font-size: clamp(1.25rem, 2.8vw, 1.85rem);
   font-weight: 600;
-  color: var(--text-secondary);
+  color: var(--accent-emerald);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -567,7 +568,7 @@ h1, h2, h3, h4, h5, h6 {
   display: inline-block;
   width: 3px;
   height: 1.3em;
-  background-color: var(--accent-cyan);
+  background-color: var(--name-red);
   margin-left: 4px;
   vertical-align: middle;
   animation: blink 1s step-end infinite;
@@ -579,7 +580,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .hero-bio {
-  color: var(--text-secondary);
+  color: #e0f2fe;
   font-size: 1.1rem;
   line-height: 1.7;
   max-width: 580px;
@@ -825,7 +826,7 @@ h1, h2, h3, h4, h5, h6 {
   width: 52px;
   height: 52px;
   border-radius: 14px;
-  background: rgba(56, 189, 248, 0.1);
+  background: rgba(94, 234, 212, 0.14);
   color: var(--accent-cyan);
   display: grid;
   place-items: center;
@@ -838,6 +839,7 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 800;
   font-family: var(--font-heading);
   line-height: 1;
+  color: var(--accent-amber);
 }
 
 .stat-label {
@@ -860,9 +862,21 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .about-bio-card p {
-  color: var(--text-secondary);
+  color: #d9f99d;
   font-size: 1.05rem;
   line-height: 1.8;
+}
+
+.about-bio-card p:nth-of-type(2) {
+  color: #a5f3fc;
+}
+
+.about-bio-card p:nth-of-type(3) {
+  color: #fed7aa;
+}
+
+.about-bio-card strong {
+  color: var(--name-red);
 }
 
 .about-highlights-card {
@@ -889,8 +903,8 @@ h1, h2, h3, h4, h5, h6 {
   width: 28px;
   height: 28px;
   border-radius: 8px;
-  background: rgba(56, 189, 248, 0.15);
-  color: var(--accent-cyan);
+  background: rgba(110, 231, 183, 0.16);
+  color: var(--accent-emerald);
   display: grid;
   place-items: center;
   flex-shrink: 0;
@@ -900,7 +914,14 @@ h1, h2, h3, h4, h5, h6 {
 .highlight-text h4 {
   font-size: 1rem;
   font-weight: 600;
+  color: #e9d5ff;
   margin-bottom: 2px;
+}
+
+.highlight-text p {
+  color: #a7f3d0;
+  font-size: 0.92rem;
+  line-height: 1.55;
 }
 
 .highlight-text p {
@@ -1054,9 +1075,9 @@ h1, h2, h3, h4, h5, h6 {
   letter-spacing: 0.06em;
   padding: 4px 12px;
   border-radius: var(--radius-full);
-  background: rgba(56, 189, 248, 0.12);
+  background: rgba(94, 234, 212, 0.14);
   color: var(--accent-cyan);
-  border: 1px solid rgba(56, 189, 248, 0.2);
+  border: 1px solid rgba(94, 234, 212, 0.28);
 }
 
 .project-date {
@@ -1070,6 +1091,7 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 700;
   margin-bottom: 12px;
   line-height: 1.3;
+  color: #fffbeb;
 }
 
 .project-subtitle {
@@ -1080,7 +1102,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 [data-theme="light"] .project-subtitle {
-  color: var(--accent-blue);
+  color: var(--accent-indigo);
 }
 
 .project-desc-list {
@@ -1094,10 +1116,14 @@ h1, h2, h3, h4, h5, h6 {
 
 .project-desc-list li {
   font-size: 0.93rem;
-  color: var(--text-secondary);
+  color: #cffafe;
   position: relative;
   padding-left: 20px;
   line-height: 1.6;
+}
+
+.project-desc-list li strong {
+  color: var(--accent-amber);
 }
 
 .project-desc-list li::before {
@@ -1125,7 +1151,22 @@ h1, h2, h3, h4, h5, h6 {
   border-radius: var(--radius-sm);
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid var(--border-glass);
-  color: var(--text-primary);
+  color: #a5f3fc;
+}
+
+.tech-tag:nth-child(4n+2) {
+  color: #ddd6fe;
+  border-color: rgba(196, 181, 253, 0.3);
+}
+
+.tech-tag:nth-child(4n+3) {
+  color: #bbf7d0;
+  border-color: rgba(110, 231, 183, 0.3);
+}
+
+.tech-tag:nth-child(4n+4) {
+  color: #fde68a;
+  border-color: rgba(253, 224, 71, 0.3);
 }
 
 [data-theme="light"] .tech-tag {
@@ -1232,7 +1273,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .achievement-details p {
-  color: var(--text-secondary);
+  color: #fef08a;
   font-size: 0.95rem;
   line-height: 1.6;
 }
@@ -1298,6 +1339,7 @@ h1, h2, h3, h4, h5, h6 {
 .timeline-title {
   font-size: 1.15rem;
   font-weight: 700;
+  color: #fbcfe8;
 }
 
 .timeline-institute {
@@ -1346,12 +1388,13 @@ h1, h2, h3, h4, h5, h6 {
 .cert-content h4 {
   font-size: 1.1rem;
   font-weight: 700;
+  color: #ddd6fe;
   margin-bottom: 4px;
 }
 
 .cert-content p {
   font-size: 0.9rem;
-  color: var(--text-secondary);
+  color: #bbf7d0;
 }
 
 .cert-date {
@@ -1682,7 +1725,7 @@ textarea.form-control {
 }
 
 .footer-text {
-  color: var(--text-muted);
+  color: var(--accent-emerald);
   font-size: 0.9rem;
 }
 
