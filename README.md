@@ -1,13 +1,13 @@
 # Sahil Singh - Personal Portfolio Website
 
-A personal portfolio website for **Sahil Singh** (Full Stack Developer & CSE Undergraduate at Lovely Professional University).
+A personal portfolio website for **Sahil Singh** (AI/ML Engineer & CSE Undergraduate at Lovely Professional University).
 
 ## 🚀 Features
 - **Hero & Profile Showcase**: High-res profile avatar with glowing aesthetics and dynamic typewriter role headline.
 - **Interactive CV Viewer**: Built-in modal viewer with download & view in new tab capabilities.
 - **Skills Matrix with Filter Tabs**: Category filtering across Languages, Frameworks, Databases, Tools, and Soft Skills.
 - **Project Deep-Dives**:
-  - **Virtual Course**: Full-Stack LMS (MERN, Firebase, Cloudinary, Razorpay).
+  - **Virtual Course**: AI/ML & Web LMS (React.js, Node.js, Firebase, Cloudinary, Razorpay).
   - **Visual-Sort-Lab**: Sorting Algorithm Visualizer with 7+ algorithms and real-time animations.
 - **Competitive Programming Profiles**: LeetCode (Rating: 1355) & CodeChef (2★, Rating: 1443).
 - **Education & Credentials**: LPU B.Tech CSE, Intermediate PCM, and verified Coursera & Tech Veda certifications.

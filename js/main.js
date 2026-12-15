@@ -25,10 +25,10 @@ function initTypewriter() {
   if (!typewriterElem) return;
 
   const roles = [
-    'Full-Stack MERN Developer',
+    'AI/ML Engineer',
     'Competitive Coder (70+ DSA)',
     'Problem Solver & Builder',
-    'Software Engineer'
+    'AI & Machine Learning Developer'
   ];
 
   let roleIndex = 0;
