@@ -1,6 +1,6 @@
-# Mayank Kumar - Personal Portfolio Website
+# Sahil Singh - Personal Portfolio Website
 
-A personal portfolio website for **Mayank Kumar** (Full Stack Developer & CSE Undergraduate at Lovely Professional University).
+A personal portfolio website for **Sahil Singh** (Full Stack Developer & CSE Undergraduate at Lovely Professional University).
 
 ## 🚀 Features
 - **Hero & Profile Showcase**: High-res profile avatar with glowing aesthetics and dynamic typewriter role headline.
@@ -20,4 +20,4 @@ A personal portfolio website for **Mayank Kumar** (Full Stack Developer & CSE Un
 - **JavaScript (ES6+)**: Typewriter animation, category filtering, CV modal management, theme toggle, copy utilities.
 
 ---
-© 2026 Mayank Kumar. All rights reserved.
+© 2026 Sahil Singh. All rights reserved.

@@ -1,9 +1,8 @@
 /**
- * Mayank Kumar - Portfolio Main JavaScript
+ * Sahil Singh - Portfolio Main JavaScript
  * Handles typing animation, skill filters, CV modal, theme toggle, copy-to-clipboard,
  * scroll observers, and interactive micro-interactions.
  */
-
 document.addEventListener('DOMContentLoaded', () => {
   initTypewriter();
   initThemeToggle();
@@ -350,7 +349,7 @@ function initContactForm() {
         `;
       }
       form.reset();
-      showToast(`Thank you, ${name}! Your message has been noted. Mayank will reply soon.`, 'success');
+      showToast(`Thank you, ${name}! Your message has been noted. Sahil will reply soon.`, 'success');
     }, 1000);
   });
 }
@@ -391,7 +390,6 @@ function initMobileMenu() {
     });
   }
 }
-
 /* ==========================================================================
    11. TOAST NOTIFICATION UTILITY
    ========================================================================== */

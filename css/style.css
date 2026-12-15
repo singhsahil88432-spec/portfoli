@@ -1,5 +1,5 @@
 /* ==========================================================================
-   MAYANK KUMAR - PORTFOLIO DESIGN SYSTEM & STYLESHEET
+   SAHIL SINGH - PORTFOLIO DESIGN SYSTEM & STYLESHEET
    Aesthetics: Ultra-Modern Glassmorphism, Dark/Light Themes, Dynamic Motion
    ========================================================================== */
 
@@ -24,6 +24,7 @@
   --accent-emerald: #10b981;
   --accent-amber: #f59e0b;
   --accent-rose: #f43f5e;
+  --name-red: #ef4444;
   
   --gradient-hero: linear-gradient(135deg, #38bdf8 0%, #818cf8 50%, #c084fc 100%);
   --gradient-accent: linear-gradient(135deg, #38bdf8 0%, #3b82f6 100%);
@@ -61,6 +62,7 @@
   --text-primary: #0f172a;
   --text-secondary: #475569;
   --text-muted: #94a3b8;
+  --name-red: #dc2626;
   
   --gradient-hero: linear-gradient(135deg, #0284c7 0%, #4f46e5 50%, #9333ea 100%);
   --gradient-accent: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
@@ -200,6 +202,10 @@ h1, h2, h3, h4, h5, h6 {
   -webkit-text-fill-color: transparent;
   background-clip: text;
   display: inline-block;
+}
+
+.name-red {
+  color: var(--name-red);
 }
 
 .section-header {
@@ -478,14 +484,16 @@ h1, h2, h3, h4, h5, h6 {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 60px;
+  grid-template-columns: 1fr;
+  gap: 48px;
   align-items: center;
+  text-align: center;
 }
 
 .hero-content {
   display: flex;
   flex-direction: column;
+  align-items: center;
   gap: 24px;
 }
 
@@ -542,7 +550,9 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 600;
   color: var(--text-secondary);
   display: flex;
+  justify-content: center;
   align-items: center;
+  flex-wrap: wrap;
   gap: 8px;
   min-height: 2.2rem;
 }
@@ -577,6 +587,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .hero-contact-pills {
   display: flex;
+  justify-content: center;
   flex-wrap: wrap;
   gap: 12px;
   margin-top: 4px;
@@ -616,6 +627,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .hero-cta-group {
   display: flex;
+  justify-content: center;
   align-items: center;
   flex-wrap: wrap;
   gap: 16px;
@@ -624,7 +636,9 @@ h1, h2, h3, h4, h5, h6 {
 
 .hero-social-bar {
   display: flex;
+  justify-content: center;
   align-items: center;
+  flex-wrap: wrap;
   gap: 14px;
   margin-top: 8px;
 }
@@ -719,7 +733,7 @@ h1, h2, h3, h4, h5, h6 {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center top;
+  object-position: center center;
   transition: transform var(--transition-smooth);
 }
 
@@ -1674,28 +1688,6 @@ textarea.form-control {
    ========================================================================== */
 
 @media (max-width: 1024px) {
-  .hero-grid {
-    grid-template-columns: 1fr;
-    text-align: center;
-    gap: 48px;
-  }
-
-  .hero-content {
-    align-items: center;
-  }
-
-  .hero-roles {
-    justify-content: center;
-  }
-
-  .hero-contact-pills {
-    justify-content: center;
-  }
-
-  .hero-cta-group {
-    justify-content: center;
-  }
-
   .stats-grid {
     grid-template-columns: repeat(2, 1fr);
   }
