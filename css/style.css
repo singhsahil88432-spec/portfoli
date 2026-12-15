@@ -13,9 +13,9 @@
   --border-glass: rgba(113, 63, 18, 0.18);
   --border-glow: rgba(180, 83, 9, 0.45);
   
-  --text-primary: #0f172a;
-  --text-secondary: #1e3a8a;
-  --text-muted: #78350f;
+  --text-primary: #991b1b;
+  --text-secondary: #dc2626;
+  --text-muted: #b91c1c;
   
   --accent-cyan: #0e7490;
   --accent-blue: #1d4ed8;
@@ -59,9 +59,9 @@
   --border-glass: rgba(113, 63, 18, 0.16);
   --border-glow: rgba(180, 83, 9, 0.4);
   
-  --text-primary: #0f172a;
-  --text-secondary: #1e3a8a;
-  --text-muted: #78350f;
+  --text-primary: #991b1b;
+  --text-secondary: #dc2626;
+  --text-muted: #b91c1c;
   --name-red: #dc2626;
   
   --gradient-hero: linear-gradient(135deg, #0284c7 0%, #4f46e5 50%, #9333ea 100%);
@@ -536,7 +536,7 @@ h1, h2, h3, h4, h5, h6 {
 .hero-greeting {
   font-size: 1.3rem;
   font-weight: 600;
-  color: #9a3412;
+  color: #dc2626;
 }
 
 .hero-name {
@@ -549,7 +549,7 @@ h1, h2, h3, h4, h5, h6 {
 .hero-roles {
   font-size: clamp(1.25rem, 2.8vw, 1.85rem);
   font-weight: 600;
-  color: var(--accent-emerald);
+  color: #dc2626;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -559,7 +559,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .typewriter-text {
-  color: var(--accent-indigo);
+  color: #b91c1c;
   position: relative;
   font-weight: 700;
 }
@@ -580,7 +580,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .hero-bio {
-  color: #1e3a8a;
+  color: #dc2626;
   font-size: 1.1rem;
   line-height: 1.7;
   max-width: 580px;
@@ -862,21 +862,21 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .about-bio-card p {
-  color: #065f46;
+  color: #dc2626;
   font-size: 1.05rem;
   line-height: 1.8;
 }
 
 .about-bio-card p:nth-of-type(2) {
-  color: #1e40af;
+  color: #dc2626;
 }
 
 .about-bio-card p:nth-of-type(3) {
-  color: #6b21a8;
+  color: #dc2626;
 }
 
 .about-bio-card strong {
-  color: #b91c1c;
+  color: #991b1b;
 }
 
 .about-highlights-card {
@@ -914,12 +914,12 @@ h1, h2, h3, h4, h5, h6 {
 .highlight-text h4 {
   font-size: 1rem;
   font-weight: 600;
-  color: #4338ca;
+  color: #991b1b;
   margin-bottom: 2px;
 }
 
 .highlight-text p {
-  color: #065f46;
+  color: #dc2626;
   font-size: 0.92rem;
   line-height: 1.55;
 }
@@ -1116,14 +1116,14 @@ h1, h2, h3, h4, h5, h6 {
 
 .project-desc-list li {
   font-size: 0.93rem;
-  color: #1e3a8a;
+  color: #dc2626;
   position: relative;
   padding-left: 20px;
   line-height: 1.6;
 }
 
 .project-desc-list li strong {
-  color: #9a3412;
+  color: #991b1b;
 }
 
 .project-desc-list li::before {
@@ -1273,7 +1273,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .achievement-details p {
-  color: #5b21b6;
+  color: #dc2626;
   font-size: 0.95rem;
   line-height: 1.6;
 }
@@ -1339,12 +1339,12 @@ h1, h2, h3, h4, h5, h6 {
 .timeline-title {
   font-size: 1.15rem;
   font-weight: 700;
-  color: #9f1239;
+  color: #991b1b;
 }
 
 .timeline-institute {
   font-size: 0.95rem;
-  color: #1e40af;
+  color: #dc2626;
 }
 
 .timeline-grade {
@@ -1388,13 +1388,13 @@ h1, h2, h3, h4, h5, h6 {
 .cert-content h4 {
   font-size: 1.1rem;
   font-weight: 700;
-  color: #4338ca;
+  color: #991b1b;
   margin-bottom: 4px;
 }
 
 .cert-content p {
   font-size: 0.9rem;
-  color: #065f46;
+  color: #dc2626;
 }
 
 .cert-date {
@@ -1725,7 +1725,7 @@ textarea.form-control {
 }
 
 .footer-text {
-  color: #065f46;
+  color: #dc2626;
   font-size: 0.9rem;
   font-weight: 500;
 }
