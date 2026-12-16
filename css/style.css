@@ -6,7 +6,7 @@
 :root {
   /* All-Rainbow Background + Rich Per-Line Colorful Typography Palette */
   --bg-primary: #a5f3fc;
-  --bg-rainbow: linear-gradient(135deg, #fca5a5 0%, #fdba74 16%, #fde047 32%, #86efac 48%, #67e8f9 64%, #93c5fd 80%, #d8b4fe 92%, #f9a8d4 100%);
+  --bg-rainbow: linear-gradient(135deg, rgba(252, 165, 165, 0.5) 0%, rgba(253, 186, 116, 0.45) 16%, rgba(253, 224, 71, 0.45) 32%, rgba(134, 239, 172, 0.45) 48%, rgba(103, 232, 249, 0.45) 64%, rgba(147, 197, 253, 0.5) 80%, rgba(216, 180, 254, 0.5) 92%, rgba(249, 168, 212, 0.5) 100%);
   --bg-secondary: linear-gradient(135deg, rgba(254, 202, 202, 0.92) 0%, rgba(254, 240, 138, 0.92) 25%, rgba(167, 243, 208, 0.92) 50%, rgba(191, 219, 254, 0.92) 75%, rgba(233, 213, 255, 0.92) 100%);
   --bg-card: rgba(255, 255, 255, 0.84);
   --bg-card-hover: rgba(255, 255, 255, 0.95);
@@ -53,7 +53,7 @@
 
 [data-theme="light"] {
   --bg-primary: #e0f2fe;
-  --bg-rainbow: linear-gradient(135deg, #fecaca 0%, #fed7aa 16%, #fef08a 32%, #bbf7d0 48%, #a5f3fc 64%, #bfdbfe 80%, #e9d5ff 92%, #fbcfe8 100%);
+  --bg-rainbow: linear-gradient(135deg, rgba(254, 202, 202, 0.52) 0%, rgba(254, 215, 170, 0.48) 16%, rgba(254, 240, 138, 0.48) 32%, rgba(187, 247, 208, 0.48) 48%, rgba(165, 243, 252, 0.48) 64%, rgba(191, 219, 254, 0.52) 80%, rgba(233, 213, 255, 0.52) 92%, rgba(251, 207, 232, 0.52) 100%);
   --bg-secondary: linear-gradient(135deg, rgba(254, 226, 226, 0.94) 0%, rgba(254, 249, 195, 0.94) 25%, rgba(209, 250, 229, 0.94) 50%, rgba(219, 234, 254, 0.94) 75%, rgba(243, 232, 255, 0.94) 100%);
   --bg-card: rgba(255, 255, 255, 0.88);
   --bg-card-hover: rgba(255, 255, 255, 0.97);
@@ -99,13 +99,20 @@ body {
   background-color: var(--bg-primary);
   background-image: var(--bg-rainbow);
   background-attachment: fixed;
-  background-size: cover;
+  background-size: 300% 300%;
+  background-position: 0% 0%;
   color: var(--text-primary);
   line-height: 1.65;
   overflow-x: hidden;
   position: relative;
   min-height: 100vh;
-  transition: background-color var(--transition-normal), color var(--transition-normal);
+  transition: background-color 1.4s ease, background-position 2.2s ease, color var(--transition-normal);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body {
+    transition: none;
+  }
 }
 
 /* Background Ambient Lights */

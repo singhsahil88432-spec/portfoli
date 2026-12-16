@@ -5,6 +5,7 @@
  */
 document.addEventListener('DOMContentLoaded', () => {
   initTypewriter();
+  initRainbowBackgroundCycle();
   initThemeToggle();
   initNavbarScroll();
   initSkillsFilter();
@@ -434,4 +435,66 @@ function updateCurrentYear() {
   if (yearSpan) {
     yearSpan.textContent = new Date().getFullYear();
   }
+}
+
+/* ==========================================================================
+   12. AUTOMATIC RAINBOW BACKGROUND CYCLER (EVERY 3 SECONDS)
+   ========================================================================== */
+function initRainbowBackgroundCycle() {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const vividColors = [
+    '#fca5a5',
+    '#fdba74',
+    '#fde047',
+    '#86efac',
+    '#67e8f9',
+    '#93c5fd',
+    '#d8b4fe',
+    '#f9a8d4'
+  ];
+
+  const lightColors = [
+    '#fecaca',
+    '#fed7aa',
+    '#fef08a',
+    '#bbf7d0',
+    '#a5f3fc',
+    '#bfdbfe',
+    '#e9d5ff',
+    '#fbcfe8'
+  ];
+
+  const positions = [
+    '0% 0%',
+    '50% 25%',
+    '100% 50%',
+    '50% 100%',
+    '0% 75%',
+    '25% 50%',
+    '75% 25%',
+    '100% 100%'
+  ];
+
+  const themeMeta = document.querySelector('meta[name="theme-color"]');
+  let stepIndex = 0;
+
+  function applyBackgroundStep() {
+    const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+    const palette = isLight ? lightColors : vividColors;
+    const nextColor = palette[stepIndex];
+
+    document.body.style.backgroundColor = nextColor;
+    document.body.style.backgroundPosition = positions[stepIndex];
+    if (themeMeta) {
+      themeMeta.setAttribute('content', nextColor);
+    }
+  }
+
+  applyBackgroundStep();
+
+  setInterval(() => {
+    stepIndex = (stepIndex + 1) % vividColors.length;
+    applyBackgroundStep();
+  }, 3000);
 }
