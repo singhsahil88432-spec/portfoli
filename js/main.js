@@ -33,10 +33,10 @@ function initTypewriter() {
   ];
 
   const roleColors = [
-    '#134e4a',
-    '#1e3a8a',
-    '#064e3b',
-    '#881337'
+    '#6ee7b7',
+    '#67e8f9',
+    '#fde047',
+    '#f0abfc'
   ];
 
   let roleIndex = 0;
@@ -444,25 +444,25 @@ function initRainbowBackgroundCycle() {
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   const vividColors = [
-    '#fca5a5',
-    '#fdba74',
-    '#fde047',
-    '#86efac',
-    '#67e8f9',
-    '#93c5fd',
-    '#d8b4fe',
-    '#f9a8d4'
+    '#450a0a',
+    '#7c2d12',
+    '#713f12',
+    '#064e3b',
+    '#164e63',
+    '#1e3a8a',
+    '#3b0764',
+    '#701a75'
   ];
 
   const lightColors = [
-    '#fecaca',
-    '#fed7aa',
-    '#fef08a',
-    '#bbf7d0',
-    '#a5f3fc',
-    '#bfdbfe',
-    '#e9d5ff',
-    '#fbcfe8'
+    '#7f1d1d',
+    '#9a3412',
+    '#854d0e',
+    '#065f46',
+    '#155e75',
+    '#1e40af',
+    '#581c87',
+    '#831843'
   ];
 
   const positions = [
