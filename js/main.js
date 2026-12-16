@@ -31,10 +31,19 @@ function initTypewriter() {
     'AI & Machine Learning Developer'
   ];
 
+  const roleColors = [
+    '#134e4a',
+    '#1e3a8a',
+    '#064e3b',
+    '#881337'
+  ];
+
   let roleIndex = 0;
   let charIndex = 0;
   let isDeleting = false;
   let typingSpeed = 90;
+
+  typewriterElem.style.color = roleColors[0];
 
   function type() {
     const currentRole = roles[roleIndex];
@@ -55,6 +64,7 @@ function initTypewriter() {
     } else if (isDeleting && charIndex === 0) {
       isDeleting = false;
       roleIndex = (roleIndex + 1) % roles.length;
+      typewriterElem.style.color = roleColors[roleIndex];
       typingSpeed = 400; // Pause before new word
     }
 
